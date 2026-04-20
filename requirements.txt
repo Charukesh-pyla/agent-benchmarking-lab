@@ -1,0 +1,10 @@
+faiss-cpu
+sentence-transformers
+litellm
+pandas
+matplotlib
+pydantic
+python-dotenv
+tqdm
+datasets
+google-genai

@@ -1,0 +1,137 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+env/
+.venv/
+ENV/
+
+# =========================
+
+# Jupyter Notebook
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# Environment variables
+
+# =========================
+
+.env
+.env.*
+*.env
+
+# =========================
+
+# API keys / secrets
+
+# =========================
+
+secrets.json
+config.yaml
+
+# =========================
+
+# Data files (large datasets)
+
+# =========================
+
+data/
+*.csv
+*.json
+*.parquet
+*.pkl
+
+# (Optional) keep sample data
+
+!data/sample/
+
+# =========================
+
+# Vector DB / embeddings
+
+# =========================
+
+faiss_index/
+*.index
+*.faiss
+
+# =========================
+
+# Logs & outputs
+
+# =========================
+
+logs/
+*.log
+outputs/
+results/
+
+# =========================
+
+# Model files
+
+# =========================
+
+models/
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# =========================
+
+# OS / Editor files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# =========================
+
+# Cache / temp
+
+# =========================
+
+.cache/
+tmp/
+temp/
+
+# =========================
+
+# Testing / coverage
+
+# =========================
+
+.coverage
+htmlcov/
+
+# =========================
+
+# Misc
+
+# =========================
+
+*.bak
+*.swp
